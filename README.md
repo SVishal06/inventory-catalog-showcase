@@ -1,10 +1,8 @@
 # B2B Ordering & Inventory Platform
 
-A catalog, ordering and stock platform I built solo for my family's electrical-goods distribution business (Super Traders & VL Traders, Tirunelveli). Retail shop owners browse the catalog and place orders from a mobile app. The business manages products, stock and orders from an admin panel.
+A catalog, ordering and stock platform I built solo for a wholesale electrical distributor. Retail shop owners browse the catalog and place orders from a mobile app. The business manages products, stock and orders from an admin panel.
 
-**Live catalog:** [inventory-catalog-gray.vercel.app](https://inventory-catalog-gray.vercel.app)
-
-> The source code is in a private repository because the system runs a real business. This repo documents the product, the architecture and the decisions behind it. I'm happy to walk through the code in an interview.
+> The source code is private because the system runs a real business, and business names in the screenshots are replaced. This repo documents the product, the architecture and the decisions behind it. I'm happy to walk through the code in an interview.
 
 ![Catalog home](catalog-home.png)
 
@@ -39,8 +37,6 @@ A wholesale distributor carries hundreds of products across 11 brands and suppli
 - Move each order through New → Confirmed → Packed → Dispatched → Delivered, or cancel it, and the shop app updates to match
 - Manage shops and products, and upload stock counts
 - Every stock change is logged (old count, new count, source, who, when) to build the sales history the forecasting model learns from
-
-<!-- Dashboard screenshot goes here once real stock data is flowing -->
 
 ## Architecture
 
